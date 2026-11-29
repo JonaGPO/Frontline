@@ -2,6 +2,10 @@
 
 Frontline is a 2D side-scrolling shooter game made with C++ and Raylib for an introductory programming project.
 
+![Gameplay](Frontline%20game1.png)
+![Gameplay](Frontline%20game2.png)
+![Gameplay](Frontline%20game3.png)
+
 ## About
 
 The game is inspired by classic arcade shooters. You control a character, move around, jump, and shoot enemies while trying to survive and get a higher score.
