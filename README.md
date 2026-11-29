@@ -29,3 +29,22 @@ The game is inspired by classic arcade shooters. You control a character, move a
 ## Development
 
 I worked on the game mechanics, tested different features, and made changes to improve how the game looks and plays. I also used ChatGPT as a tool to help me understand code, fix bugs, and improve certain parts of the project.
+## How to Run (Windows)
+
+**Requirements:** MSYS2 (MINGW64 environment) with `g++` and the [Raylib](https://www.raylib.com/) library installed.
+
+1. Open the **MSYS2 MINGW64** terminal.
+2. Go to the folder where you downloaded the project:
+
+cd /c/path/to/Frontline
+
+3. Compile the game:
+
+g++ main.cpp -o frontline.exe -lraylib -lopengl32 -lgdi32 -lwinmm
+
+4. Run it:
+
+./frontline.exe
+
+
+Keep the image files (`Character.png`, `Enemy.png`) in the same folder as the executable.
